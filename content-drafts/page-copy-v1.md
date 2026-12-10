@@ -6,7 +6,8 @@ Draft, 10 Dec 2026. For review only. Not for the live site yet.
 - `[confirm]` = a fact the owner must check before it goes live.
 - `[if true]` = a safety claim. Publish it only if it happens on every visit.
 - Decided by Chris: teeth brushing only; value-adds, no discounts (end the Google-review voucher); no cage dryers (hand-dried); no CCTV claims; award named exactly; $20 pick-up within a zone.
-- Still provisional (owner can change): "from $X" prices; new hand-scissored tier; cat page kept low-key.
+- Decided: full price table on /prices/ (ranges by size).
+- Still provisional (owner can change): new hand-scissored tier; cat page kept low-key.
 - Research claims are written cautiously. Sources: content-research/research-papers.md.
 - Prices come from the current menu PDF (undated). Lowest price in each band shown as "from".
 - Voice follows the brand guide: calm expert, short sentences, no puns, no medical claims.
@@ -107,27 +108,38 @@ De-matting from $30 · Undercoat removal from $30 · Skin and coat treatment fro
 
 **H1:** Grooming prices
 
-**Direct answer:** A dog groom at Pawsitive Image costs from $45 for a small-dog basic groom to $250 for an extra-large full groom. Cat grooming starts at $90.
+**Direct answer:** Every price is listed below. A dog groom at Pawsitive Image costs from $45 for a small-dog basic groom to $250 for an extra-large full groom. Cat grooming starts at $90.
 
 | Dog grooming | Small | Medium | Large | X-large |
 |---|---|---|---|---|
-| Basic groom | from $45 | from $60 | from $90 | from $130 |
-| Full groom | from $70 | from $100 | from $130 | from $170 |
-| Hand-scissored styling | from $[120] | from $[ ] | – | – |
+| Basic groom | $45–60 | $60–80 | $90–120 | $130–200 |
+| Full groom | $70–100 | $100–130 | $130–160 | $170–250 |
+| Hand-scissored styling | $[ ] | $[ ] | $[ ] | – |
 
 Size guide: Small up to [X] kg · Medium [X–Y] kg · Large [Y–Z] kg · X-large over [Z] kg [confirm]
+Where you land in each range depends on coat length, condition and how settled your dog is. We confirm the price before we start.
 
-| Cat grooming | |
+| Cat grooming | Price |
 |---|---|
-| Basic groom | from $90 |
-| Full groom | from $130 |
+| Basic groom | $90–130 |
+| Full groom | $130–180 |
 
 | Spa (added to a groom) | Small | Medium | Large |
 |---|---|---|---|
 | Nanobubble sea-salt spa | $70 | $80 | $90 |
 | Green tea herb pack spa | $80 | $100 | $150 |
 
-**Add-ons:** listed as on /dog-grooming/.
+| Add-on | Price |
+|---|---|
+| Skin and coat treatment | $15 (S) · $20 (M) · $25 (L) · $30 (XL) |
+| De-matting | $30–100 |
+| Undercoat removal | $30–100 |
+| Medicated bath (your vet-prescribed shampoo) | $15–30 |
+| Paw shaving | $10–20 |
+| Ear cleaning | $10–20 |
+| Nail clipping | $10–30 |
+| Face trimming | $15–20 |
+| Teeth brushing | $[ ] [confirm] |
 
 **Pick-up and drop-off:** $20 return within [zone, e.g. east Singapore, confirm]. Further away, WhatsApp us for a quote.
 
