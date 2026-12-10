@@ -5,7 +5,9 @@ Draft, 10 Dec 2026. For review only. Not for the live site yet.
 **How to read this**
 - `[confirm]` = a fact the owner must check before it goes live.
 - `[if true]` = a safety claim. Publish it only if it happens on every visit.
-- Round 1 answers used for now (owner can change): teeth brushing only; value-adds, no discounts; "from $X" prices; new hand-scissored tier; cat page kept low-key.
+- Decided by Chris: no cage dryers (hand-dried); no CCTV claims; award named exactly; $20 pick-up within a zone.
+- Still provisional (owner can change): teeth brushing only; value-adds, no discounts; "from $X" prices; new hand-scissored tier; cat page kept low-key.
+- Research claims are written cautiously. Sources: content-research/research-papers.md.
 - Prices come from the current menu PDF (undated). Lowest price in each band shown as "from".
 - Voice follows the brand guide: calm expert, short sentences, no puns, no medical claims.
 
@@ -23,7 +25,7 @@ Draft, 10 Dec 2026. For review only. Not for the live site yet.
 [Book on WhatsApp] · ★ [4.x] from [N] Google reviews [confirm]
 
 **Proof strip**
-- [Award name, year, placing, body] [confirm, or replace with: "Head groomer certified by the Singapore Kennel Club and Kennel Club of Taiwan"]
+- [Award name, year, placing, body] [confirm, owner to send photo of certificate or trophy]
 - Head groomer Ming Quan: [15+] years of grooming [confirm]
 - A groomer stays with your dog throughout [if true]
 
@@ -37,9 +39,10 @@ Also: cat grooming → /cat-grooming/
 **What happens during your dog's groom**
 1. **We ask first.** Health, vaccinations, temperament and the look you want. We agree the cut in writing.
 2. **We check your dog.** Skin, coat, ears and paws before we start. If something needs a vet, we tell you.
-3. **We stay with your dog.** A groomer is with your dog on the table, in the bath and while drying [if true].
-4. **We stop if your dog is stressed.** We would rather finish another day than push on.
-5. **We keep a record.** Every groom is recorded and kept for two years.
+3. **We stay with your dog.** A groomer is with your dog on the table, in the bath and while drying [if true]. No cage dryers. Your dog is dried by hand.
+4. **We handle gently.** Bathing and drying are the most stressful parts of a groom for many dogs, so we go slowly and use a harness, not a neck loop, on the table [if true]. We mix shampoo fresh for each dog [if true].
+5. **We stop if your dog is stressed.** We would rather finish another day than push on.
+6. **We keep a record.** Every groom is recorded and kept for two years.
 
 **Reviews:** 6 Google reviews with dog's first name and before/after photo [confirm permission].
 
@@ -74,7 +77,7 @@ A full groom finished entirely by hand with scissors: teddy bear, Korean-style o
 
 **Grooming by coat type**
 - **Curly and long hair** (Poodle, Bichon, Maltese, Shih Tzu, Yorkie, Maltipoo, Cavapoo): these coats keep growing. They look best with a scissor finish every 4–6 weeks.
-- **Double coats** (Pomeranian, Japanese Spitz, Golden Retriever, Corgi, Shiba): we de-shed and tidy. We do not shave double coats. The coat protects the skin from heat and sun, and shaving can make it grow back patchy.
+- **Double coats** (Pomeranian, Japanese Spitz, Golden Retriever, Corgi, Shiba): we de-shed and tidy. We do not shave double coats unless matting leaves no kinder option. A double coat insulates the skin, and a close shave can take three months or more to grow back, sometimes much longer.
 - **Wire coats** (Miniature Schnauzer, terriers): clipped, or hand-stripped to keep the coat's texture and colour. Our head groomer holds the Singapore Kennel Club hand-stripping certificate.
 
 **Add-ons**
@@ -86,7 +89,9 @@ De-matting from $30 · Undercoat removal from $30 · Skin and coat treatment fro
 - **How often should my dog be groomed?** Most dogs with growing coats need a groom every 4–6 weeks. Double-coated dogs every 4–8 weeks. Singapore's humidity makes coats mat faster, so shorter gaps help.
 - **How long does a groom take?** About [X] hours for a basic groom and [Y] for a full groom [confirm]. We send a WhatsApp when your dog is ready.
 - **Is my dog ever left alone?** No. A groomer stays with your dog throughout, including on the table and while drying [if true].
-- **Do you use cage dryers?** [Answer depends on Q6.]
+- **Do you use cage dryers?** No. Every dog is dried by hand, with a groomer beside it.
+- **My dog has a flat face. Is grooming safe?** Flat-faced breeds such as Shih Tzus and Pugs feel heat more. We keep drying cool and give them extra breaks [if true].
+- **Will you check for ticks?** Yes. Ticks are found on dogs in Singapore, so we check at every groom and tell you if we find any, so you can talk to your vet.
 - **Do you sedate?** No. Groomers in Singapore may not sedate. If your dog is very anxious, we may suggest talking to your vet first.
 - **My dog is badly matted. Must you shave?** Sometimes a short clip is kinder than hours of brushing out. We will show you and agree it with you first.
 - **How old must a puppy be for a first groom?** [From X weeks, after Y vaccinations, confirm]. A short first visit helps puppies get used to grooming.
@@ -124,7 +129,7 @@ Size guide: Small up to [X] kg · Medium [X–Y] kg · Large [Y–Z] kg · X-lar
 
 **Add-ons:** listed as on /dog-grooming/.
 
-**Pick-up and drop-off:** $20 return [within zone, confirm Q9].
+**Pick-up and drop-off:** $20 return within [zone, e.g. east Singapore, confirm]. Further away, WhatsApp us for a quote.
 
 **What can change the price:** heavy matting (de-matting from $30), coat length, size, and dogs who need extra time to stay calm. We quote before we start.
 
@@ -145,7 +150,7 @@ Size guide: Small up to [X] kg · Medium [X–Y] kg · Large [Y–Z] kg · X-lar
 **Direct answer:** We brush your dog's teeth with pet-safe toothpaste at the end of a groom. It helps with everyday hygiene. It does not replace veterinary dental care.
 
 **Why we no longer offer scaling or polishing**
-Since October 2026, the AVS Code of Animal Welfare for pet groomers says only vets may do dental scaling or polishing. We follow the Code. Cleaning done without anaesthesia also cannot reach below the gum line, where most dental disease starts.
+Since October 2026, the AVS Code of Animal Welfare for pet groomers says only vets may do dental scaling or polishing. We follow the Code. Vet groups (AVDC, WSAVA) also advise against cleaning without anaesthesia. It cannot reach below the gum line, where gum disease starts, and it can make teeth look clean when they are not.
 
 **See your vet if your dog has:** loose or broken teeth, bleeding or red gums, strong bad breath, pain when eating, or visible brown tartar.
 
@@ -155,7 +160,8 @@ Since October 2026, the AVS Code of Animal Welfare for pet groomers says only ve
 
 **FAQ**
 - **Do you do non-anaesthetic dental cleaning?** No. In Singapore, only vets may scale or polish teeth.
-- **How often should my dog's teeth be brushed?** Daily at home is best. A brush at each groom helps.
+- **How often should my dog's teeth be brushed?** Daily at home is best. One study found weekly brushing reduced tartar, but only daily brushing clearly reduced gum inflammation. A brush at each groom is a bonus, not a replacement.
+- **Are small dogs more at risk?** Yes. A UK study of over 22,000 dogs found dogs under 10 kg were about three times more likely to have gum disease. Toy Poodles were among the highest-risk breeds.
 - **My dog has tartar. Can you remove it?** No. Please see your vet.
 
 ---
@@ -190,7 +196,7 @@ Since October 2026, the AVS Code of Animal Welfare for pet groomers says only ve
 
 **From:** basic $90, full $130. De-matting quoted before we start.
 
-**Our rules for cats:** we never trim whiskers. We never sedate. If a cat is too stressed, we stop and call you.
+**Our rules for cats:** we never trim whiskers (the AVS Code forbids it). We avoid scruffing and heavy restraint. We never sedate. If a cat is too stressed, we stop and call you.
 
 **FAQ:** How often? (long-haired cats every 6–8 weeks [confirm]) · Can you groom a nervous cat? · What is a lion cut? · My cat is matted, what happens?
 
@@ -199,7 +205,7 @@ Since October 2026, the AVS Code of Animal Welfare for pet groomers says only ve
 ## 7. Services hub `/services/`
 
 **H1:** Our services
-Five cards, one line each: Dog grooming · Hand-scissored styling · Dog spa · Teeth brushing · Cat grooming. Plus pick-up and drop-off, $20 return.
+Five cards, one line each: Dog grooming · Hand-scissored styling · Dog spa · Teeth brushing · Cat grooming. Plus pick-up and drop-off, $20 return within [zone].
 
 ---
 
@@ -230,7 +236,7 @@ Five cards, one line each: Dog grooming · Hand-scissored styling · Dog spa · 
 - **Address:** 350 Ubi Ave 1, #01-939, Singapore 400350
 - **Hours:** Tue–Fri 9am–[6pm], Sat–Sun 9am–[8pm or 6pm], closed Mondays, open public holidays [confirm]
 - **Getting here:** [X]-minute walk from Ubi MRT (DT27) or Eunos MRT (EW7) [confirm]. Buses: [confirm]. Parking: [confirm].
-- **Pick-up:** $20 return [zone, confirm].
+- **Pick-up:** $20 return within [zone, confirm]. Further away, ask for a quote.
 
 ---
 
