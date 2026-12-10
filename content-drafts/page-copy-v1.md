@@ -6,8 +6,8 @@ Draft, 10 Dec 2026. For review only. Not for the live site yet.
 - `[confirm]` = a fact the owner must check before it goes live.
 - `[if true]` = a safety claim. Publish it only if it happens on every visit.
 - Decided by Chris: teeth brushing only; value-adds, no discounts (end the Google-review voucher); no cage dryers (hand-dried); no CCTV claims; award named exactly; $20 pick-up within a zone.
-- Decided: full price table on /prices/ (ranges by size); new hand-scissored styling tier (suggested prices in [ ], owner to set).
-- Still provisional (owner can change): cat page kept low-key.
+- Decided: full price table on /prices/ (ranges by size); new hand-scissored styling tier (suggested prices in [ ], owner to set); cat grooming gets its own low-key page.
+- All 9 decisions are settled. What's left: the owner fills every [confirm].
 - Research claims are written cautiously. Sources: content-research/research-papers.md.
 - Prices come from the current menu PDF (undated). Lowest price in each band shown as "from".
 - Voice follows the brand guide: calm expert, short sentences, no puns, no medical claims.
