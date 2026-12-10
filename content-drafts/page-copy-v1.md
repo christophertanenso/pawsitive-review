@@ -6,8 +6,8 @@ Draft, 10 Dec 2026. For review only. Not for the live site yet.
 - `[confirm]` = a fact the owner must check before it goes live.
 - `[if true]` = a safety claim. Publish it only if it happens on every visit.
 - Decided by Chris: teeth brushing only; value-adds, no discounts (end the Google-review voucher); no cage dryers (hand-dried); no CCTV claims; award named exactly; $20 pick-up within a zone.
-- Decided: full price table on /prices/ (ranges by size).
-- Still provisional (owner can change): new hand-scissored tier; cat page kept low-key.
+- Decided: full price table on /prices/ (ranges by size); new hand-scissored styling tier (suggested prices in [ ], owner to set).
+- Still provisional (owner can change): cat page kept low-key.
 - Research claims are written cautiously. Sources: content-research/research-papers.md.
 - Prices come from the current menu PDF (undated). Lowest price in each band shown as "from".
 - Voice follows the brand guide: calm expert, short sentences, no puns, no medical claims.
@@ -73,8 +73,8 @@ Also: cat grooming → /cat-grooming/
 | Time | about [1.5–2] hours [confirm] | about [2.5–4] hours [confirm] |
 | From | $45 | $70 |
 
-**Hand-scissored styling (new tier, proposed)**
-A full groom finished entirely by hand with scissors: teddy bear, Korean-style or show-inspired shapes. It takes longer and holds its shape for weeks. From $[120] [owner to set].
+**Hand-scissored styling (new tier)**
+A full groom finished entirely by hand with scissors: teddy bear, Korean-style or show-inspired shapes. It takes longer and holds its shape for weeks. From $[120] for small dogs [owner to set].
 
 **Grooming by coat type**
 - **Curly and long hair** (Poodle, Bichon, Maltese, Shih Tzu, Yorkie, Maltipoo, Cavapoo): these coats keep growing. They look best with a scissor finish every 4–6 weeks.
@@ -114,7 +114,7 @@ De-matting from $30 · Undercoat removal from $30 · Skin and coat treatment fro
 |---|---|---|---|---|
 | Basic groom | $45–60 | $60–80 | $90–120 | $130–200 |
 | Full groom | $70–100 | $100–130 | $130–160 | $170–250 |
-| Hand-scissored styling | $[ ] | $[ ] | $[ ] | – |
+| Hand-scissored styling | $[120–150] | $[150–180] | $[ ] | – |
 
 Size guide: Small up to [X] kg · Medium [X–Y] kg · Large [Y–Z] kg · X-large over [Z] kg [confirm]
 Where you land in each range depends on coat length, condition and how settled your dog is. We confirm the price before we start.
